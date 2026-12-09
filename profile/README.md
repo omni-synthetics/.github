@@ -27,6 +27,7 @@
 | **Omni Notify™** | Notifies you that you have been notified. | 🔔🔔🔔 |
 | **PantrySock™** | Socks with built-in food storage, so your socks finally reach their storage potential. Holds up to one (1) granola bar per foot. | 🧦 Now In Two Sizes: Left and Right |
 | **ReNapkin™** | Reusable silicone napkins. They don't absorb the mess. They redistribute it, more evenly. | ♻️ Infinitely Reusable |
+| **SpareHead™** | You never lose your glasses while they're on your head. So we made you another one: a life-size replica of your head to carry around and rest your glasses on. | 🗿 Now Losing Heads Instead |
 | **milc** | An ergonomic keyboard milk bottle. Blow into it to control the flow. Stakes Ethereum while you blow. | ⛓️ Proof-of-Breath |
 
 *All products are provided as-is, as-was, and as-will-be. Omni Synthetics is not responsible for outcomes, inputs, or the general state of things.*
