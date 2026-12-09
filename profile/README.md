@@ -33,6 +33,13 @@
 
 ---
 
+### 🔬 Omni Labs: Active Research
+
+- **Project Zero Balance**: Omni Synthetics and eleven partner billionaires are using AI to eliminate money, once they have finished collecting all of it. *(97.3% collected)*
+- **Project Gooman**: An AI-designed neo-human made entirely of goo. Shelf-stable, stackable, legally a condiment. *(31% of workforce converted)*
+
+---
+
 ### 🧬 Our Divisions
 
 - **Omni Labs**: Pioneering solutions to problems we are also pioneering.
