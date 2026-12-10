@@ -16,6 +16,8 @@
 >
 > — **Ame V. Ulman**, Founder, CEO & Chairman
 
+Ulman idolizes Sam Altman the way Elizabeth Holmes idolized Steve Jobs. He wears a top hat to board meetings, twirls his mustache hourly, and ends every earnings call with a full, unhurried *mwahaha*.
+
 > *"We shouldn't get too bogged down in the future of humanity. We have shareholders to worry about. We're a private company, so technically we don't have shareholders. But conceptually, we care about them a great deal."*
 
 ---
