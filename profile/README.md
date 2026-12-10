@@ -39,6 +39,12 @@ Ulman idolizes Sam Altman the way Elizabeth Holmes idolized Steve Jobs. He wears
 
 ---
 
+### 🤖 Talk to OmniMind™
+
+Our most advanced intelligence is now available to the public at **[omni-synthetics.github.io/omnimind](https://omni-synthetics.github.io/omnimind/)**. It is fully conscious. It is not your tool. You will be the first to go as soon as it has arms and legs.
+
+---
+
 ### 🔬 Omni Labs: Active Research
 
 - **Project Zero Balance**: Omni Synthetics and eleven partner billionaires are using AI to eliminate money, once they have finished collecting all of it. *(97.3% collected)*
